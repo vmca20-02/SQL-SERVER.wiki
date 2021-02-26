@@ -166,7 +166,7 @@ USE dbPiezasProveedores
 
 8.1. Mostrar el numero de ventas de cada producto,ordenado de mas a menos ventas.
 
-8.2. Obtener un informe completo de ventas,indicando el nombre del cajero que realizo la venta,nombre y precios de los productos vendidos,y piso en el que se encuentra la maquina registradora donde se realizo la venta.
+8.2. Obtener un informe completo de ventas,indicando el nombre del cajero que realizo la venta,nombre y precios de los &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;productos vendidos,y piso en el que se encuentra la maquina registradora donde se realizo la venta.
 
 * SIN JOIN
 
