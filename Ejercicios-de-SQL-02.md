@@ -32,15 +32,15 @@ USE dbEmpleadosDepartamentos
 
 2.2. Obtener los nombres y apellidos de los empleados que trabaja en departamentos cuyo presupuesto sea mayor de 60.000.
 
-* Sin sub-consulta
+* SIN SUB-CONSULTA
 
-* Con sub-consulta
+* CON SUB-CONSULTA
 
 2.3. Obtener los datos de los departamentos cuyo presupuesto es superior al presupuesto medio de todos los departamentos.
 
 2.4. Obtener los nombres(únicamente los nombres) de los departamentos que tienen mas de dos empleados.
 
-* Con sub-consulta
+* CON SUB-CONSULTA
 
 2.5. Reasignar a los empleados del departamento de investigación(código 77) al departamento de informática (código 14).
 
@@ -64,9 +64,9 @@ USE dbAlmacenes
 
 3.4.Obtener los números de referencia de las cajas que están en Bilbao.
 
-* Sin sub-consultas
+* SIN SUB-CONSULTA
 
-* Con sub-consultas
+* CON SUB-CONSULTA
 
 3.5. Vaciar el contenido de los almacenes que están saturados.
 
