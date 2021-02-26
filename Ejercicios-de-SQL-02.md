@@ -140,7 +140,7 @@ USE dbPiezasProveedores
 
 * CON SUB-CONSULTA EXISTS
 
-6.3. Obtener los nombres de los proveedores que suministran las piezas mas caras,indicando el nombre de la pieza y el precio al que la suministran.
+6.3. Obtener los nombres de los proveedores que suministran las piezas mas caras,indicando el nombre de la pieza y el precio al &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;que la suministran.
 
 ### 7. LOS CIENTIFICOS
 
