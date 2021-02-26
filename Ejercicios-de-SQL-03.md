@@ -228,7 +228,7 @@ Now we want to get the percentage of late orders over total orders.
 So now for the PercentageLateOrders, we get a decimal value like we should. But to make the output easier to read, 
 let's cut the PercentLateOrders off at 2 digits to the right of the decimal point.
 
-48.Customer grouping <br>
+48. Customer grouping <br>
 Andrew Fuller, the VP of sales at Northwind, would like to do a sales campaign for existing customers. 
 He'd like to categorize customers into groups, based on how much they ordered in 2016. 
 Then, depending on which group the customer is in, he will target the customer with different sales materials.
