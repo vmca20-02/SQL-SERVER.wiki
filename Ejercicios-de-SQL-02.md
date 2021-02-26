@@ -78,7 +78,7 @@ USE dbCinema
 
 4.2. Mostrar todas las salas que no proyectan ninguna película.
 
-4.3. Mostrar la información de todas las salas y,si se proyecta alguna película en la sala,mostrar también la información de la película.
+4.3. Mostrar la información de todas las salas y,si se proyecta alguna película en la sala,mostrar también la información de la &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;película.
 
 4.4. Mostrar la información de todas las películas y,si se proyecta en alguna sala,mostrar también la información de la sala.
 
