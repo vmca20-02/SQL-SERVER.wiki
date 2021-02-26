@@ -1,4 +1,4 @@
-## Ejercicios de Base de Borja Sotomayor
+## Ejercicios de Bases de Datos de Borja Sotomayor
 
 ### 1. ARTICULOS
 
