@@ -32,7 +32,7 @@
 
 16. Obtener la información de los proveedores en orden ascendente de ciudad.
 
-### FUNCIONES INTEGRADAS
+# FUNCIONES INTEGRADAS
 
 17. Listar cuantos proveedores viven en París.
 
