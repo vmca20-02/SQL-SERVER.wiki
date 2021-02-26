@@ -12,36 +12,34 @@ In the Categories table, selecting all the fields using this SQL
 We’d like to see just the FirstName, LastName, and HireDate of all the employees with the Title of Sales Representative. 
 Write a SQL statement that returns only those employees.
 
-4.Sales Representatives in the United States (3 row(s) affected)
+4. Sales Representatives in the United States (3 row(s) affected)
 Now we’d like to see the same columns as above, but only for those employees that both have the title of Sales Representative, and also are in the United States.
 
-5.Orders placed by specific EmployeeID (42 row(s) affected)
+5. Orders placed by specific EmployeeID (42 row(s) affected)
 Show all the orders placed by a specific employee. The EmployeeID for this Employee (Steven Buchanan) is 5.
 
 6. Suppliers and ContactTitles (24 row(s) affected)
 In the Suppliers table, show the SupplierID, ContactName, and ContactTitle for those Suppliers whose ContactTitle is not Marketing Manager.
 
-7.Products with “queso” in ProductName (2 row(s) affected)
+7. Products with “queso” in ProductName (2 row(s) affected)
 In the products table, we’d like to see the ProductID and ProductName for those products where the ProductName includes the string “queso”.
 
-8.Orders shipping to France or Belgium (96 row(s) affected)
+8. Orders shipping to France or Belgium (96 row(s) affected)
 Looking at the Orders table, there’s a field called ShipCountry. Write a query that shows the OrderID, CustomerID, 
 and ShipCountry for the orders where the ShipCountry is either France or Belgium.
 
-9.Orders shipping to any country in Latin America (173 row(s) affected)
+9. Orders shipping to any country in Latin America (173 row(s) affected)
 Now, instead of just wanting to return all the orders from France of Belgium, we want to show all the orders 
 from any Latin American country. But we don’t have a list of Latin American countries in a table in the Northwind database. 
 So, we’re going to just use this list of Latin American countries that happen to be in the Orders table:
 
-10.Employees, in order of age (9 row(s) affected)
+10. Employees, in order of age (9 row(s) affected)
 For all the employees in the Employees table, show the FirstName, LastName, Title, and BirthDate. 
 Order the results by BirthDate, so we have the oldest employees first.
 
+11. Showing only the Date with a DateTime field (9 row(s) affected)
 
---11.Showing only the Date with a DateTime field (9 row(s) affected)
-
---In the output of the query above, showing the Employees in order of BirthDate, we see the time of the BirthDate field, 
---which we don’t want. Show only the date portion of the BirthDate field.
+In the output of the query above, showing the Employees in order of BirthDate, we see the time of the BirthDate field, which we don’t want. Show only the date portion of the BirthDate field.
 
 
 --12.Employees full name (9 row(s) affected)
