@@ -81,7 +81,7 @@ Listar para cada pieza, la cantidad total que de ella aportan entre todos los pr
 
 36. Listar para cada proveedor (por nombre),la cantidad de tipos de piezas que aporta, en orden de nombre del proveedor.
 
-36(B). Obtener la información del proveedor y la pieza que están situados en la misma ciudad, pero que no aparezcan &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;proveedores cuyo estado sea 20.
+36(B). Obtener la información del proveedor y la pieza que están situados en la misma ciudad, pero que no aparezcan &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;proveedores cuyo estado sea 20.
 
 37. Obtener todas las posibles parejas de proveedor que residan en la misma ciudad.
 
