@@ -6,161 +6,151 @@ USE dbTiendaInformatica
 
 1.1. Obtener el precio medio de los productos de cada fabricante,mostrando el nombre del fabricante.
 
- . Sin INNER JOIN
+* SIN INNER JOIN
 
- . INNER JOIN
+* INNER JOIN
 
---1.2.Obtener los nombres de los fabricantes que ofrezcan productos cuyo precio medio sea mayor o igual a 150.
+1.2. Obtener los nombres de los fabricantes que ofrezcan productos cuyo precio medio sea mayor o igual a 150.
 
-Sin INNER JOIN
+* SIN INNER JOIN
 
-Con INNER JOIN
+* INNER JOIN
 
---1.3.Obtener el nombre y precio del artıculo mas barato
+1.3. Obtener el nombre y precio del artıculo mas barato
 
---1.4.Obtener una lista con el nombre y precio de los artıculos mas caros de cada proveedor(incluyendo el nombre del proveedor).
+1.4. Obtener una lista con el nombre y precio de los artículos mas caros de cada proveedor(incluyendo el nombre del proveedor).
 
----Sin INNER JOIN--
+* SIN INNER JOIN
 
----Con INNER JOIN---
+* INNER JOIN
 
----2.EMPLEADOS---
+### 2.EMPLEADOS
 
---USE dbEmpleadosDepartamentos
+USE dbEmpleadosDepartamentos
 
----2.1.Obtener el numero de empleados en cada departamento.
+2.1. Obtener el numero de empleados en cada departamento.
 
----2.2.Obtener los nombres y apellidos de los empleados que trabaja en departamentos cuyo presupuesto sea mayor de 60.000.
+2.2. Obtener los nombres y apellidos de los empleados que trabaja en departamentos cuyo presupuesto sea mayor de 60.000.
 
----Sin sub-consulta---
+* Sin sub-consulta
 
----Con sub-consulta---
+* Con sub-consulta
 
----2.3.Obtener los datos de los departamentos cuyo presupuesto es superior al presupuesto medio de todos los departamentos.
+2.3. Obtener los datos de los departamentos cuyo presupuesto es superior al presupuesto medio de todos los departamentos.
 
----2.4.Obtener los nombres(unicamente los nombres) de los departamentos que tienen mas de dos empleados.
+2.4. Obtener los nombres(únicamente los nombres) de los departamentos que tienen mas de dos empleados.
 
----Con sub-consulta---
+* Con sub-consulta
 
----2.5.Reasignar a los empleados del departamento de investigacion(codigo 77) al departamento de informatica (codigo 14).
+2.5. Reasignar a los empleados del departamento de investigación(código 77) al departamento de informática (código 14).
 
----2.6.Despedir a todos los empleados que trabajan para el departamento de informatica(codigo 14).
+2.6. Despedir a todos los empleados que trabajan para el departamento de informática(código 14).
 
----2.7.Despedir a todos los empleados que trabajen para departamentos cuyo presupuesto sea superior a los 60.000
+2.7. Despedir a todos los empleados que trabajen para departamentos cuyo presupuesto sea superior a los 60.000
 
+### 3. LOS ALMACENES
 
+USE dbAlmacenes
 
----3.LOS ALMACENES---
+3.1. Obtener los códigos de los almacenes en los cuales el valor medio de las cajas sea superior a 150.
 
---USE dbAlmacenes
+3.2. Obtener el numero de cajas que hay en cada almacén.
 
----3.1.Obtener los codigos de los almacenes en los cuales el valor medio de las cajas sea superior a 150.
+* No se tienen en cuenta los almacenes vacíos
 
----3.2.Obtener el numero de cajas que hay en cada almacen.
+* Se tienen en cuenta los almacenes vacíos
 
----No se tienen en cuenta los almacenes vacıos---
+3.3. Obtener los códigos de los almacenes que están saturados(los almacenes donde el numero de cajas es superior a la capacidad).
 
----Se tienen en cuenta los almacenes vacıos
+3.4.Obtener los números de referencia de las cajas que están en Bilbao.
 
----3.3.Obtener los codigos de los almacenes que estan saturados(los almacenes donde el numero de cajas es superior a la capacidad).
+* Sin sub-consultas
 
----3.4.Obtener los numeros de referencia de las cajas que estan en Bilbao.
+* Con sub-consultas
 
----Sin sub-consultas---
+3.5. Vaciar el contenido de los almacenes que están saturados.
 
----Con sub-consultas---
+### 4.PELICULAS Y SALAS
 
----3.5.Vaciar el contenido de los almacenes que estan saturados.
+USE dbCinema
 
+4.1. Mostrar todas las películas que no han sido caliﬁcadas.
 
+4.2. Mostrar todas las salas que no proyectan ninguna película.
 
----4.PELICULAS Y SALAS---
+4.3. Mostrar la información de todas las salas y,si se proyecta alguna película en la sala,mostrar también la información de la película.
 
---USE dbCinema
+4.4. Mostrar la información de todas las películas y,si se proyecta en alguna sala,mostrar también la información de la sala.
 
----4.1.Mostrar todas las pelıculas que no han sido caliﬁcadas.
+4.5. Mostrar los nombres de las películas que no se proyectan en ninguna sala.
 
----4.2.Mostrar todas las salas que no proyectan ninguna pelıcula.
+* CON JOIN
 
---4.3.Mostrar la informacion de todas las salas y,si se proyecta alguna pelıcula en la
---    sala,mostrar tambien la informacion de la pelıcula.
+* CON SUB-CONSULTA
 
---4.4.Mostrar la informacion de todas las pelıculas y,si se proyecta en alguna sala,
---    mostrar tambien la informacion de la sala.
+4.6. Hacer constar que todas las películas no caliﬁcadas han sido caliﬁcadas 'no reco-mendables para menores de 13 anios'.
 
---4.5.Mostrar los nombres de las pelıculas que no se proyectan en ninguna sala.
+4.7. Eliminar todas las salas que proyectan películas recomendadas para todos los públicos.
 
----CON JOIN---
+* CON SUB-CONSULTA
 
----CON SUB-CONSULTA---
+* CON JOIN
 
----4.6.Hacer constar que todas las pelıculas no caliﬁcadas han sido caliﬁcadas 'no reco-mendables para menores de 13 anios'.
+### 5.LOS DIRECTORES
 
----4.7.Eliminar todas las salas que proyectan pelıculas recomendadas para todos los publicos.
+USE dbDespachos
 
----CON SUB-CONSULTA---
+5.1. Mostrar los datos de los directores que no tienen jefes.
 
----CON JOIN---
+5.2. Mostrar el numero de directores que hay en cada despacho.
 
----5.LOS DIRECTORES---
+Sin tener en cuenta despachos vacíos
 
---USE dbDespachos
+* Teniendo en cuenta despachos vacíos
 
----5.1.Mostrar los datos de los directores que no tienen jefes.
+5.3. Mostrar los datos de los directores cuyos jefes no tienen jefes.
 
----5.2.Mostrar el numero de directores que hay en cada despacho.
+5.4. Mostrar los nombres y apellidos de los directores junto con los de su jefe.
 
----Sin tener en cuenta despachos vacios---
+* Mostrar directores que no tienen jefes
 
----Teniendo en cuenta despachos vacios---
+* Mostrar directores sin jefe
 
----5.3.Mostrar los datos de los directores cuyos jefes no tienen jefes.
+5.5. Mostrar el numero de despachos que están sobre utilizados.
 
----5.4.Mostrar los nombres y apellidos de los directores junto con los de su jefe.
+5.6. Asignar a todos los empleados apellidados Pérez un nuevo jefe con DNI 74568521.
 
----Mostrar directores que no tienen jefes---
+5.7. Despedir a todos los directores,excepto a los que no tienen jefe.
 
----Mostrar directores sin jefe---
+### 6.PIEZAS Y PROVEEDORES
 
----5.5.Mostrar el numero de despachos que estan sobreutilizados.
+USE dbPiezasProveedores
 
----5.6.Asignar a todos los empleados apellidados Perez un nuevo jefe con DNI 74568521.
+6.1. Obtener los nombres de los proveedores que suministran la pieza 1.
 
----5.7.Despedir a todos los directores,excepto a los que no tienen jefe.
+* SIN SUB-CONSULTA
 
+* CON SUB-CONSULTA
 
+6.2. Obtener los nombres de las piezas suministradas por el proveedor cuyo código es HAL.
 
----6.PIEZAS Y PROVEEDORES---
+* SIN SUB-CONSULTA
 
---USE dbPiezasProveedores
+* CON SUB-CONSULTA IN
 
----6.1.Obtener los nombres de los proveedores que suministran la pieza 1.
+* CON SUB-CONSULTA EXISTS
 
----SIN SUB-CONSULTA---
+6.3. Obtener los nombres de los proveedores que suministran las piezas mas caras,indicando el nombre de la pieza y el precio al que la suministran.
 
----CON SUB-CONSULTA---
+### 7. LOS CIENTIFICOS
 
---6.2.Obtener los nombres de las piezas suministradas por el proveedor cuyo codigo es HAL.
+7.1. Sacar una relación completa de los científicos asignados a cada proyecto.MostrarDNI,Nombre del cientıﬁco,Identiﬁcador del proyecto y nombre del proyecto.
 
----SIN SUB-CONSULTA---
+* SIN JOIN
 
----CON SUB-CONSULTA IN---
+* CON JOIN
 
----CON SUB-CONSULTA EXISTS---
-
----6.3.Obtener los nombres de los proveedores que suministran las piezas mas caras,
----    indicando el nombre de la pieza y el precio al que la suministran.
-
----7.LOS CIENTIFICOS---
-
---7.1.Sacar una relacion completa de los cientıﬁcos asignados a cada proyecto.Mostrar
---    DNI,Nombre del cientıﬁco,Identiﬁcador del proyecto y nombre del proyecto.
-
----SIN JOIN---
-
----CON JOIN---
-
---7.2.Obtener el numero de proyectos al que esta asignado cada cientıﬁco(mostrar el DNI y el nombre).
+7.2. Obtener el numero de proyectos al que esta asignado cada científico(mostrar el DNI y el nombre).
 
 --7.3.Obtener el numero de cientıﬁcos asignados a cada proyecto(mostrar el identiﬁcador de proyecto y el nombre del proyecto).
 
