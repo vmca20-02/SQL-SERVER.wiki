@@ -125,8 +125,7 @@ We'd like to investigate some more shipping options for our customers, to be abl
 Return the three ship countries with the highest average freight overall, in descending order by average freight.
 
 
-26/27
-26. High freight charges - 2015 (3 row(s) affected)<br>
+26_27. High freight charges - 2015 (3 row(s) affected)<br>
 We're continuing on the question above on high freight charges. 
 Now, instead of using all the orders we have, we only want to see orders from the year 2015.
 
