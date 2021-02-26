@@ -18,7 +18,7 @@ USE dbTiendaInformatica
 
 1.3. Obtener el nombre y precio del artıculo mas barato
 
-1.4. Obtener una lista con el nombre y precio de los artículos mas caros de cada proveedor(incluyendo el nombre del proveedor).
+1.4. Obtener una lista con el nombre y precio de los artículos mas caros de cada proveedor(incluyendo el nombre del &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;proveedor).
 
 * SIN INNER JOIN
 
