@@ -50,7 +50,7 @@
 
 24. Listar la cantidad de proveedores que aportan piezas.
 
-### AGRUPAMIENTO DE DATOS
+#### AGRUPAMIENTO DE DATOS
 
 25. Obtener el número de proveedor y la suma total de piezas que aporta.
 
