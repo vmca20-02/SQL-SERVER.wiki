@@ -73,11 +73,9 @@ Show the date of the first order ever made in the Orders table.
 16. Countries where there are customers (21 row(s) affected)<br>
 Show a list of countries where the Northwind company has customers.
 
-
 17. Contact titles for customers (12 row(s) affected)<br>
 Show a list of all the different values in the Customers table for ContactTitles. Also include a count for each ContactTitle.
 This is similar in concept to the previous question “Countries where there are customers”, except we now want a count for each ContactTitle.
-
 
 18. Products with associated supplier names (77 row(s) affected)<br>
 We’d like to show, for each product, the associated Supplier. Show the ProductID, ProductName, and the CompanyName of the Supplier. Sort by ProductID.
@@ -85,13 +83,12 @@ This question will introduce what may be a new concept, the Join clause in SQL.
 The Join clause is used to join two or more relational database tables together in a logical way.
 Here’s a data model of the relationship between Products and Suppliers
 
-
 19. Orders and the Shipper that was used (52 row(s) affected)<br>
 We’d like to show a list of the Orders that were made, including the Shipper that was used. 
 Show the OrderID, OrderDate (date only), and CompanyName of the Shipper, and sort by OrderID.
 In order to not show all the orders (there’s more than 800), show only those rows with an OrderID of less than 10300.
 
-## NIVEL INTERMEDIO
+### NIVEL INTERMEDIO
 
 20. Categories, and the total products in each category (8 row(s) affected)<br>
 For this problem, we’d like to see the total number of products in each category. 
