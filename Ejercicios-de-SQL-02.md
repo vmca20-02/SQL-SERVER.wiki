@@ -24,7 +24,7 @@ USE dbTiendaInformatica
 
 * INNER JOIN
 
-### 2.EMPLEADOS
+### 2. EMPLEADOS
 
 USE dbEmpleadosDepartamentos
 
@@ -96,7 +96,7 @@ USE dbCinema
 
 * CON JOIN
 
-### 5.LOS DIRECTORES
+### 5. LOS DIRECTORES
 
 USE dbDespachos
 
@@ -104,7 +104,7 @@ USE dbDespachos
 
 5.2. Mostrar el numero de directores que hay en cada despacho.
 
-Sin tener en cuenta despachos vacíos
+* Sin tener en cuenta despachos vacíos
 
 * Teniendo en cuenta despachos vacíos
 
@@ -152,67 +152,63 @@ USE dbPiezasProveedores
 
 7.2. Obtener el numero de proyectos al que esta asignado cada científico(mostrar el DNI y el nombre).
 
---7.3.Obtener el numero de cientıﬁcos asignados a cada proyecto(mostrar el identiﬁcador de proyecto y el nombre del proyecto).
+7.3. Obtener el numero de científicos asignados a cada proyecto(mostrar el identiﬁcador de proyecto y el nombre del proyecto).
 
----7.4.Obtener el numero de horas de dedicacion de cada cientiﬁco.
+7.4. Obtener el numero de horas de dedicación de cada científico.
 
---7.5.Obtener el DNI y nombre de los cientıﬁcos que se dedican a mas de un proyecto y
---    cuya dedicacion media a cada proyecto sea superior a las 80 horas.
+7.5.Obtener el DNI y nombre de los científicos que se dedican a mas de un proyecto y cuya dedicación media a cada proyecto sea superior a las 80 horas.
 
----CON SUB-CONSULTA---
+* CON SUB-CONSULTA
 
----CON INNER JOIN---
+* CON INNER JOIN
 
----8.LOS GRANDES ALMACENES---
+### 8. LOS GRANDES ALMACENES
 
----8.1.Mostrar el numero de ventas de cada producto,ordenado de mas a menos ventas.
+8.1. Mostrar el numero de ventas de cada producto,ordenado de mas a menos ventas.
 
---8.2.Obtener un informe completo de ventas,indicando el nombre del cajero que realizo la venta,
---    nombre y precios de los productos vendidos,y piso en el que se encuentra la 
---    maquina registradora donde se realizo la venta.
+8.2. Obtener un informe completo de ventas,indicando el nombre del cajero que realizo la venta,nombre y precios de los productos vendidos,y piso en el que se encuentra la maquina registradora donde se realizo la venta.
 
----SIN JOIN---
+* SIN JOIN
 
----CON JOIN---
+* CON JOIN
 
----8.3.Obtener las ventas totales realizadas en cada piso.
+8.3. Obtener las ventas totales realizadas en cada piso.
 
----8.4.Obtener el codigo y nombre de cada empleado junto con el importe total de sus ventas.
+8.4. Obtener el código y nombre de cada empleado junto con el importe total de sus ventas.
 
----8.5.Obtener el codigo y nombre de aquellos cajeros que hayan realizado ventas en pisos
----    cuyas ventas totales sean inferiores a los 500.
+8.5. Obtener el código y nombre de aquellos cajeros que hayan realizado ventas en pisos cuyas ventas totales sean inferiores a los 500.
 
----9.LOS INVESTIGADORES---
+### 9. LOS INVESTIGADORES
 
----9.1.Obtener el DNI y nombre de aquellos investigadores que han realizado mas de una reserva.
+9.1. Obtener el DNI y nombre de aquellos investigadores que han realizado mas de una reserva.
 
----CON INNER JOIN---
+* CON INNER JOIN
 
----CON SUB-CONSULTA---
+* CON SUB-CONSULTA
 
---9.2.Obtener un listado completo de reservas,incluyendo los siguientes datos:
-  --1.DNI y nombre del investigador,junto con el nombre de su facultad.
-  --2.Numero de serie y nombre del equipo reservado,junto con el nombre de la facultad a la que pertenece.
-  --3.Fecha de comienzo y ﬁn de la reserva.
+9.2. Obtener un listado completo de reservas,incluyendo los siguientes datos:
+   1. DNI y nombre del investigador,junto con el nombre de su facultad.
+   2. Numero de serie y nombre del equipo reservado,junto con el nombre de la facultad a la que pertenece.
+   3. Fecha de comienzo y ﬁn de la reserva.
 
----9.3.Obtener el DNI y el nombre de los investigadores que han reservado equipos que no son de su facultad.
+9.3. Obtener el DNI y el nombre de los investigadores que han reservado equipos que no son de su facultad.
 
----CON INNER JOIN---
+* CON INNER JOIN
 
----CON EXISTS--
+* CON EXISTS
 
----9.4.Obtener los nombres de las facultades en las que ningun investigador ha realizado una reserva.
+9.4. Obtener los nombres de las facultades en las que ningún investigador ha realizado una reserva.
 
----9.5.Obtener los nombres de las facultades con investigadores 'ociosos'(investigadores que no han realizado ninguna reserva).
+9.5. Obtener los nombres de las facultades con investigadores 'ociosos'(investigadores que no han realizado ninguna reserva).
 
----CON SUB-CONSULTA(VERSION #1)---
+* CON SUB-CONSULTA(VERSION #1)
 
----CON SUB-CONSULTA(VERSION #2)---
+* CON SUB-CONSULTA(VERSION #2)
 
----9.6.Obtener el numero de serie y nombre de los equipos que nunca han sido reservados.
+9.6. Obtener el numero de serie y nombre de los equipos que nunca han sido reservados.
 
----CON INNER JOIN---
+* CON INNER JOIN
 
----CON SUB-CONSULTA IN---
+* CON SUB-CONSULTA IN
 
----CON EXISTS---
+* CON EXISTS
