@@ -1,4 +1,4 @@
-#### Ejercicios de Base de Datos Ana Cecilia Odio
+## Ejercicios de Base de Borja Sotomayor
 
 ### 1. ARTICULOS
 
