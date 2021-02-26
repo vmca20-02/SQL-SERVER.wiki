@@ -156,7 +156,7 @@ USE dbPiezasProveedores
 
 7.4. Obtener el numero de horas de dedicación de cada científico.
 
-7.5.Obtener el DNI y nombre de los científicos que se dedican a mas de un proyecto y cuya dedicación media a cada proyecto sea superior a las 80 horas.
+7.5.Obtener el DNI y nombre de los científicos que se dedican a mas de un proyecto y cuya dedicación media a cada proyecto &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sea superior a las 80 horas.
 
 * CON SUB-CONSULTA
 
