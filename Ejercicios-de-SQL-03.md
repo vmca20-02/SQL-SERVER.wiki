@@ -2,7 +2,7 @@
 
 ### NIVEL BASICO
 
-1. Which shippers do we have? (3 row(s) affected)
+1. Which shippers do we have? (3 row(s) affected)<br>
 We have a table called Shippers. Return all the fields from all the shippers 
 
 2. Certain fields from Categories (8 row(s) affected)
