@@ -176,7 +176,7 @@ USE dbPiezasProveedores
 
 8.4. Obtener el código y nombre de cada empleado junto con el importe total de sus ventas.
 
-8.5. Obtener el código y nombre de aquellos cajeros que hayan realizado ventas en pisos cuyas ventas totales sean inferiores a los 500.
+8.5. Obtener el código y nombre de aquellos cajeros que hayan realizado ventas en pisos cuyas ventas totales sean inferiores a &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;los 500.
 
 ### 9. LOS INVESTIGADORES
 
