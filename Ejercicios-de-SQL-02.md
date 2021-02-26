@@ -60,7 +60,7 @@ USE dbAlmacenes
 
 * Se tienen en cuenta los almacenes vacíos
 
-3.3. Obtener los códigos de los almacenes que están saturados(los almacenes donde el numero de cajas es superior a la capacidad).
+3.3. Obtener los códigos de los almacenes que están saturados(los almacenes donde el numero de cajas es superior a la &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;capacidad).
 
 3.4.Obtener los números de referencia de las cajas que están en Bilbao.
 
