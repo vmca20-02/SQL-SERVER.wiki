@@ -144,7 +144,7 @@ USE dbPiezasProveedores
 
 ### 7. LOS CIENTIFICOS
 
-7.1. Sacar una relación completa de los científicos asignados a cada proyecto.MostrarDNI,Nombre del cientıﬁco,Identiﬁcador del proyecto y nombre del &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;proyecto.
+7.1. Sacar una relación completa de los científicos asignados a cada proyecto.MostrarDNI,Nombre del cientıﬁco,Identiﬁcador del &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;proyecto y nombre del proyecto.
 
 * SIN JOIN
 
