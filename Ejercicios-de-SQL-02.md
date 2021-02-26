@@ -70,7 +70,7 @@ USE dbAlmacenes
 
 3.5. Vaciar el contenido de los almacenes que están saturados.
 
-### 4.PELICULAS Y SALAS
+### 4. PELICULAS Y SALAS
 
 USE dbCinema
 
@@ -122,7 +122,7 @@ USE dbDespachos
 
 5.7. Despedir a todos los directores,excepto a los que no tienen jefe.
 
-### 6.PIEZAS Y PROVEEDORES
+### 6. PIEZAS Y PROVEEDORES
 
 USE dbPiezasProveedores
 
