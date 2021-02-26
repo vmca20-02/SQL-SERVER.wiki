@@ -1,4 +1,4 @@
-                            ---EJERCISIOS VARIOS(Sotogarcia)---
+#### Ejercicios de Base de Datos Ana Cecilia Odio
 
 ### 1. ARTICULOS
 
