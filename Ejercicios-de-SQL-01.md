@@ -58,7 +58,7 @@
 
 27. Una forma diferente para crearle una alias a una columna sin nombre.
 
-### USO DEL HAVING
+#### USO DEL HAVING
 
 28. Listar la cantidad de piezas que aporta cada proveedor pero sin tomar en cuenta al proveedor S2.
 
@@ -71,7 +71,7 @@
 Listar para cada pieza, la cantidad total que de ella aportan entre todos los proveedores, pero, de manera que aparezcan 
 únicamente las piezas con número mayor a P2 /PS(2).
 
-### CONSULTA DE MAS DE UNA TABLA
+#### CONSULTA DE MAS DE UNA TABLA
 
 31,32,33.  Listar el número, nombre de cada pieza suministrada, junto a la cantidad  que se aporta de dicha pieza.
 
