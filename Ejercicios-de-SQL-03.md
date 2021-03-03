@@ -1,6 +1,6 @@
 ## Ejercicios de Bases de Datos de Sylvia Moestl Vasilik
 
-### NIVEL BASICO
+### BASIC LEVEL
 
 1. Which shippers do we have? (3 row(s) affected)<br>
 We have a table called Shippers. Return all the fields from all the shippers 
@@ -88,7 +88,7 @@ We’d like to show a list of the Orders that were made, including the Shipper t
 Show the OrderID, OrderDate (date only), and CompanyName of the Shipper, and sort by OrderID.
 In order to not show all the orders (there’s more than 800), show only those rows with an OrderID of less than 10300.
 
-### NIVEL INTERMEDIO
+### INTERMEDIATE LEVEL
 
 20. Categories, and the total products in each category (8 row(s) affected)<br>
 For this problem, we’d like to see the total number of products in each category. 
@@ -150,7 +150,7 @@ One employee (Margaret Peacock, EmployeeID 4) has placed the most orders.
 However, there are some customers who've never placed an order with her. 
 Show only those customers who have never placed an order with her.
 
-### NIVEL AVANZADO
+### ADVANCED LEVEL
 
 32. High-value customers (6 row(s) affected)<br>
 We want to send all of our high-value customers a special VIP gift. 
