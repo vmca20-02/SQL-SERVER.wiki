@@ -1,4 +1,4 @@
-## Ejercicios de Bases de Datos de Sylvia Moestl Vasilik
+## Database Exercises by Sylvia Moestl Vasilik
 
 ### BASIC LEVEL
 
